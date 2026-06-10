@@ -1,0 +1,9 @@
+[project]
+name = "langchain-agentic-rag"
+version = "1.0.0"
+description = "Corrective/agentic RAG (multi-query, grading, query rewrite) on LangChain"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
